@@ -1,0 +1,12 @@
+name: EuroWages_Spatial_Dashboard
+title: EuroWages_Spatial_Dashboard
+username: filippomariaincecchi
+account: filippomariaincecchi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17498791
+bundleId: 12116202
+url: https://filippomariaincecchi.shinyapps.io/EuroWages_Spatial_Dashboard/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

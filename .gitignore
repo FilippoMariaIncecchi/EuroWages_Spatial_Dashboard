@@ -1,0 +1,16 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# macOS
+.DS_Store
+
+# shinyapps.io local credentials (never commit tokens/secrets)
+rsconnect/*/*/*.dcf.bak
+
+# Editor / OS
+.vscode/
+Thumbs.db
